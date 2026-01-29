@@ -7,8 +7,8 @@ st.set_page_config(page_title="开发设计部门全景知识库", layout="wide"
 # --- 模拟数据 (建议由 Excel 维护) ---
 # 关键在于给文档打标签：属于哪个组？是通用的吗？
 data = [
-    {"title": "公司Wi-Fi连接指南", "url": "#", "tag": "通用", "type": "基础"},
-    {"title": "报销制度2024版", "url": "#", "tag": "通用", "type": "行政"},
+    {"title": "公司Wi-Fi连接指南", "url": "https://doc.weixin.qq.com/sheet/e3_AO0AEQbVAP8CNtth12GhQTT04VaBs?scode=AN8Aage_AAseajO9kJ", "tag": "通用", "type": "基础"},
+    {"title": "报销制度2024版", "url": "https://doc.weixin.qq.com/doc/w3_AO0AEQbVAP8CNIDTk2F2mT4mZjGUN?scode=AN8Aage_AAsdKWeW3O", "tag": "通用", "type": "行政"},
     {"title": "开发-测试联调SOP", "url": "#", "tag": "交互流程", "type": "研发流程"},
     {"title": "设计稿交付规范", "url": "#", "tag": "交互流程", "type": "设计规范"},
     {"title": "Java后端编码规范", "url": "#", "tag": "开发组", "type": "内部"},
@@ -40,8 +40,8 @@ if search_term:
 st.subheader("🏢 公共服务大厅")
 common_cols = st.columns(4)
 common_links = [
-    ("📝 人事考勤", "#"), ("💰 财务报销", "#"), 
-    ("💻 IT/VPN权限", "#"), ("📅 会议室预定", "#")
+    ("📝 人事考勤", "https://doc.weixin.qq.com/doc/w3_AO0AEQbVAP8CNIDTk2F2mT4mZjGUN?scode=AN8Aage_AAsdKWeW3O"), ("💰 财务报销", "https://doc.weixin.qq.com/sheet/e3_AO0AEQbVAP8CNtth12GhQTT04VaBs?scode=AN8Aage_AAseajO9k"), 
+    ("💻 IT/VPN权限", "https://doc.weixin.qq.com/sheet/e3_AO0AEQbVAP8CNtth12GhQTT04VaBs?scode=AN8Aage_AAseajO9k"), ("📅 会议室预定", "https://doc.weixin.qq.com/sheet/e3_AO0AEQbVAP8CNtth12GhQTT04VaBs?scode=AN8Aage_AAseajO9k")
 ]
 for i, (name, link) in enumerate(common_links):
     with common_cols[i]:
